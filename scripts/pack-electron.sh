@@ -36,6 +36,14 @@ cd out
 cp tetrioplus/resources/desktop-ci/yarn.lock .
 patch package.json tetrioplus/resources/desktop-ci/package.json.diff
 yarn --ignore-engines
+rm node_modules/register-scheme/build/Release/node-addon-api/src/nothing.a.ar-file-list
+rm node_modules/register-scheme/build/Release/register-protocol-handler.node
+rm node_modules/register-scheme/index.js
+rm node_modules/register-scheme/package.json
+rm node_modules/register-scheme/src/register.h
+rm node_modules/register-scheme/src/register_linux.cpp
+rm node_modules/register-scheme/src/register_mac.m
+rm node_modules/register-scheme/src/register_win.cpp
 cd ..
 
 # note: bit of a hack, assumes we're being called from build.sh after doing the tpsecore build
