@@ -53,6 +53,16 @@ fs.writeFileSync(
   ).replace("app.commandLine.appendSwitch('--in-process-gpu');", '')
 );
 
+
+fs.unlinkSync('out/node_modules/register-scheme/build/Release/node-addon-api/src/nothing.a.ar-file-list');
+fs.unlinkSync('out/node_modules/register-scheme/build/Release/register-protocol-handler.node');
+fs.unlinkSync('out/node_modules/register-scheme/index.js');
+fs.unlinkSync('out/node_modules/register-scheme/package.json');
+fs.unlinkSync('out/node_modules/register-scheme/src/register.h');
+fs.unlinkSync('out/node_modules/register-scheme/src/register_linux.cpp');
+fs.unlinkSync('out/node_modules/register-scheme/src/register_mac.m');
+fs.unlinkSync('out/node_modules/register-scheme/src/register_win.cpp');
+
 fs.writeFileSync(
   'out/preload.js',
   fs.readFileSync('out/preload.js', 'utf8') +
