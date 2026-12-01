@@ -14,4 +14,4 @@
 # GitLab CI will automatically create a release when this matches.
 # Do not update until ready! Also, never update more than once per
 # version bump.
-a6c5239
+6a26330
